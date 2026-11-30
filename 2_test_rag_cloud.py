@@ -66,7 +66,7 @@ def main():
 
     # 15 DOMANDE TEST:
     # 1) Domande puntuali / Single-hop:
-    # user_query="Quanti CFU e quante ore frontali prevede l'insegnamento di 'Geometria e algebra' al primo anno di Ingegneria Elettronica e Informatica?"
+    user_query="Quanti CFU e quante ore frontali prevede l'insegnamento di 'Geometria e algebra' al primo anno di Ingegneria Elettronica e Informatica?"
     # user_query="Entro quale data e con quanti CFU minimi uno studente del primo anno di Ingegneria Elettronica e Informatica può iscriversi al secondo anno senza risultare fuori corso?"
     # user_query="Quali tecnologie utilizza DocFlow AI per combinare ricerca vettoriale densa e ricerca lessicale sparsa nella sua pipeline di retrieval ibrido?"
     
@@ -76,7 +76,7 @@ def main():
     # user_query="Quali sono gli insegnamenti propedeutici obbligatori per poter sostenere l'esame di 'Analisi matematica II'?"
 
     # 3) Domande Multi-hop / Sintesi tra più pagine o documenti:
-    user_query="Quali sono tutti i corsi di laurea triennale dell'Università di Ferrara erogati prevalentemente a distanza secondo l'Allegato B al Regolamento Didattico?"
+    # user_query="Quali sono tutti i corsi di laurea triennale dell'Università di Ferrara erogati prevalentemente a distanza secondo l'Allegato B al Regolamento Didattico?"
     # user_query="Quali sono i tre macro-scenari industriali in cui DocFlow AI è stato validato sul campo nella Sezione 4.3 e quale riduzione percentuale dei tempi di riconciliazione ordini è stata ottenuta nel settore manifatturiero?"
     # user_query="Come può uno studente assolvere gli Obblighi Formativi Aggiuntivi (OFA) assegnati al momento dell'immatricolazione in Ingegneria Elettronica e Informatica?"
 

@@ -91,14 +91,14 @@ def main():
 
     # 15 DOMANDE TEST:
     # 1) Domande puntuali / Single-hop:
-    # user_query="Quanti CFU e quante ore frontali prevede l'insegnamento di 'Geometria e algebra' al primo anno di Ingegneria Elettronica e Informatica?"
+    user_query="Quanti CFU e quante ore frontali prevede l'insegnamento di 'Geometria e algebra' al primo anno di Ingegneria Elettronica e Informatica?"
     # user_query="Entro quale data e con quanti CFU minimi uno studente del primo anno di Ingegneria Elettronica e Informatica può iscriversi al secondo anno senza risultare fuori corso?"
     # user_query="Quali tecnologie utilizza DocFlow AI per combinare ricerca vettoriale densa e ricerca lessicale sparsa nella sua pipeline di retrieval ibrido?"
     
     # 2) Domande su tabelle, diagrammi e infografiche:
     # user_query="In base allo schema architetturale illustrato nella Figura 1 di DocFlow AI, quali sono le tre macro-fasi della pipeline di Indexing (Batch / Offline)?"
     # user_query="Se uno studente di Ingegneria Elettronica e Informatica ha già acquisito i crediti per 'Architettura e sviluppo di servizi Internet', quale esame non può inserire nel piano di studi secondo la tabella delle incompatibilità?"
-    user_query="Quali sono gli insegnamenti propedeutici obbligatori per poter sostenere l'esame di 'Analisi matematica II'?"
+    # user_query="Quali sono gli insegnamenti propedeutici obbligatori per poter sostenere l'esame di 'Analisi matematica II'?"
 
     # 3) Domande Multi-hop / Sintesi tra più pagine o documenti:
     # user_query="Quali sono tutti i corsi di laurea triennale dell'Università di Ferrara erogati prevalentemente a distanza secondo l'Allegato B al Regolamento Didattico?"

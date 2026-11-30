@@ -22,7 +22,7 @@ JUDGE_MODEL = "nvidia/nemotron-3.5-super-vl:free"
 
 
 
-# System prompt fisso: definisce il ruolo imparziale e mitiga il verbosity bias (Zheng et al., 2023)
+# System prompt fisso: definisce il ruolo imparziale e mitiga il verbosity bias
 SYSTEM_PROMPT = (
     "Sei un giudice accademico imparziale incaricato di valutare un sistema RAG "
     "(Retrieval-Augmented Generation) tramite single-answer grading. "
@@ -102,7 +102,7 @@ def valuta_singolo_test(dati):
     num_fonti_totali = len(contesti)
 
     # Prompt strutturato: impone la spiegazione PRIMA del punteggio (Chain-of-Thought implicito)
-    # per allinearsi al protocollo single-answer grading di Zheng et al. (2023)
+    # per allinearsi al protocollo single-answer grading 
     istruzioni = f"""Analizza la DOMANDA, le FONTI RECUPERATE (chunk testuali oppure immagini di pagine PDF) e la RISPOSTA GENERATA dal modello.
 
 DOMANDA DELL'UTENTE:
@@ -230,7 +230,7 @@ def main():
                 df_riepilogo.to_excel(writer, sheet_name="Riepilogo_Statistiche", index=False)
                 df_dettaglio.to_excel(writer, sheet_name="Dettaglio_Domande", index=False)
 
-                # --- FORMATTAZIONE FOGLIO 1: Riepilogo_Statistiche ---
+                # FORMATTAZIONE FOGLIO 1: Riepilogo_Statistiche
                 ws_riep = writer.sheets["Riepilogo_Statistiche"]
                 ws_riep.freeze_panes = "A2"
                 for col in ws_riep.columns:
@@ -244,7 +244,7 @@ def main():
                             cell.fill = PatternFill("solid", fgColor="2F5597")
                 ws_riep.row_dimensions[1].height = 28
 
-                # --- FORMATTAZIONE FOGLIO 2: Dettaglio_Domande ---
+                # FORMATTAZIONE FOGLIO 2: Dettaglio_Domande
                 ws_det = writer.sheets["Dettaglio_Domande"]
                 ws_det.freeze_panes = "D2"
 
